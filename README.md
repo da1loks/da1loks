@@ -22,5 +22,6 @@
 </p>
 
 <p align="center">
-  <a href="https://da1loks.ru"><img src="./assets/portfolio.png" width="160" alt="Portfolio" /></a>
+  <a href="https://da1loks.ru"><img src="./assets/portfolio.png" width="144" alt="Portfolio" /></a>&nbsp;
+  <a href="https://t.me/da1loks"><img src="./assets/telegram.png" width="144" alt="Message me on Telegram" /></a>
 </p>
