@@ -3,8 +3,14 @@
 </p>
 
 <p align="center">
-  <strong>Full-stack developer &amp; DevOps engineer</strong><br />
-  I build web and mobile apps, APIs, and bots. I’m currently exploring machine learning.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.png" />
+    <img src="./assets/intro-light.png" width="540" alt="Full-stack developer &amp; DevOps engineer" />
+  </picture><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-dark.png" />
+    <img src="./assets/bio-light.png" width="360" alt="I build web and mobile apps, APIs, and bots. I’m currently exploring machine learning." />
+  </picture>
 </p>
 
 <!-- Technology icons from Simple Icons (https://simpleicons.org/), exported locally. -->
@@ -15,4 +21,6 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://da1loks.ru">Portfolio ↗</a></p>
+<p align="center">
+  <a href="https://da1loks.ru"><img src="./assets/portfolio.png" width="160" alt="Portfolio" /></a>
+</p>
